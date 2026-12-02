@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECHFEST 2026 | College Festival</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1c;
+    color: white;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #10172b;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.login-btn {
+    background: #6959ed;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+    linear-gradient(rgba(8,13,28,0.83), rgba(8,13,28,0.93)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600")
+    center/cover;
+}
+
+.tag {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #a78bfa;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #6959ed;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: #5141d5;
+    transform: translateY(-3px);
+}
+
+/* Common Section */
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-desc {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 45px;
+}
+
+/* Events */
+.events {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.event-card {
+    background: #141d33;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid #26324c;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+}
+
+.event-card .icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.event-card h3 {
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* About */
+.about {
+    background: #10172b;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 20px auto;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* Registration */
+.register {
+    text-align: center;
+}
+
+.register h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.register p {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+    background: #050916;
+    text-align: center;
+    padding: 30px;
+    color: #94a3b8;
+}
+
+/* Mobile Responsive */
+@media(max-width: 900px) {
+    .events {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .events {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">TECHFEST 2026</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="login-btn">Register</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<div class="hero" id="home">
+
+    <div class="tag">THE BIGGEST COLLEGE FEST</div>
+
+    <h1>INNOVATE. CREATE. CELEBRATE.</h1>
+
+    <h2>TECHFEST 2026</h2>
+
+    <p>
+        Experience technology, creativity and competition.
+        Discover your talent, connect with innovative minds
+        and be part of something extraordinary.
+    </p>
+
+    <a href="#events" class="primary-btn">
+        Explore Events →
+    </a>
+
+</div>
+
+<!-- Events -->
+<section id="events">
+
+    <h2 class="section-title">Explore Events</h2>
+
+    <p class="section-desc">
+        Discover competitions and showcase your skills.
+    </p>
+
+    <div class="events">
+
+        <div class="event-card">
+            <div class="icon">💻</div>
+            <h3>Technical Events</h3>
+            <p>
+                Hackathons, coding competitions,
+                robotics and innovation challenges.
+            </p>
+        </div>
+
+        <div class="event-card">
+            <div class="icon">🎭</div>
+            <h3>Cultural Events</h3>
+            <p>
+                Dance, music, drama and
+                creative performances.
+            </p>
+        </div>
+
+        <div class="event-card">
+            <div class="icon">🎮</div>
+            <h3>Gaming Events</h3>
+            <p>
+                Esports tournaments and
+                exciting gaming competitions.
+            </p>
+        </div>
+
+        <div class="event-card">
+            <div class="icon">🏆</div>
+            <h3>Sports Events</h3>
+            <p>
+                Sports competitions,
+                fitness challenges and teamwork.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+
+    <h2 class="section-title">About TECHFEST</h2>
+
+    <p>
+        TECHFEST is a college festival that brings together
+        students to celebrate technology, creativity,
+        innovation and talent. It provides a platform for
+        students to participate in competitions, showcase
+        their abilities and connect with others.
+    </p>
+
+</section>
+
+<!-- Registration -->
+<section class="register" id="contact">
+
+    <h2>Ready to Be Part of the Celebration?</h2>
+
+    <p>
+        Register yourself and showcase your talent at TECHFEST 2026.
+    </p>
+
+    <button class="primary-btn" onclick="registerNow()">
+        Register Now →
+    </button>
+
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 TECHFEST | College Festival</p>
+    <p style="margin-top:10px;">
+        Innovate. Create. Celebrate.
+    </p>
+</footer>
+
+<script>
+function registerNow() {
+    alert("Registration portal coming soon!");
+}
+</script>
+
+</body>
+</html>
